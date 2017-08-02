@@ -1,1 +1,2 @@
-Welcome to the Netty-Dovakin-PushService wiki!
+> v0.4.0 beta
+
